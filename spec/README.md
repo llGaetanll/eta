@@ -30,6 +30,8 @@ language's.
 - [Match](match.md)
 - [Bool and if](bool-and-if.md)
 - [Classes](classes.md)
+- [Standard classes](standard-classes.md)
+- [Prelude](prelude.md)
 - [Field access](field-access.md)
 - [Packages and modules](packages-and-modules.md)
 - [Visibility](visibility.md)

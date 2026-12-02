@@ -10,10 +10,10 @@ other name is a type. The types a program defines therefore start with an
 uppercase letter, and type parameters with a lowercase one.
 
 ```eta
-data Option a = Some a // a is a variable
-              | None
+data Slot a = Full a // a is a variable
+            | Empty
 
-data option = _ U8 // refused
+data slot = _ U8 // refused
 ```
 
 `fn` is reserved: it may not name anything, so that the language can give it

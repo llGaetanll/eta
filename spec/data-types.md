@@ -85,8 +85,8 @@ data Config = retries retries : U8 // refused
 A data type may take type parameters, written lowercase after its name.
 
 ```eta
-data Option a = Some a
-              | None
+data Slot a = Full a
+            | Empty
 
 data Pair a b = _
                 first : a
