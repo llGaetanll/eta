@@ -19,11 +19,20 @@ does, and writes:
   of its own, one indent in, with `with` after the last, a blank line, and
   then the members:
   ```eta
-  impl Show (Foo a b) where
-      a : A + B
-      b : C + D with
+  impl Size for Pair a b where
+      a : Size + Add
+      b : Size + Mul with
 
-      show f = ...
+      size p = ...
+  ```
+- **The members of a class** have a blank line between them, so a default
+  stays next to its signature:
+  ```eta
+  class PartialEq for a with
+      eq : a -> a -> Bool
+
+      ne : a -> a -> Bool
+      ne x y = !(eq x y)
   ```
 - **Visibility lists** are merged, all the `ext` lists of a file into one and
   all the `int` lists into another, each where the first of its kind was.

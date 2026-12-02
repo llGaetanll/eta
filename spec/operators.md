@@ -4,7 +4,7 @@ An operator is another way to write a call to a class member. Every member
 has a name, and there is no function named `+`:
 
 ```eta
-class Add a with
+class Add for a with
     add : a -> a -> a
 
 double x = x + x // the same as add x x
