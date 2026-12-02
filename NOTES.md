@@ -35,7 +35,7 @@
 - A linter, which could ask for `int` and `ext` lists at the top of a file.
 
 # Checklist
-Settled, written up in docs/LANGUAGE.md:
+Settled, written up in spec/:
 - [x] Layout: definitions at column 0, blocks laid out by column
 - [x] Comments `//` and doc comments `///`
 - [x] Names: case matters only for type variables
@@ -62,7 +62,7 @@ Expressions:
 
 Types:
 - [ ] A dedicated discussion of type classes and what they allow. The
-  Classes section of docs/LANGUAGE.md is a first draft, not settled. Raised so
+  spec/classes.md is a first draft, not settled. Raised so
   far, none of it decided:
   - classes over several types (`From a b`), needed for conversions
   - `for` in every class and impl, as in Rust: `class From a for b`,
